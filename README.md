@@ -30,14 +30,14 @@ The Smart Helmet prototype explores an automated approach to detecting a possibl
 # Hardware Components
 
 Component	Purpose
-ESP32	-Main microcontroller
-MPU-series motion sensor	Measures acceleration and angular velocity
-GPS Module-	Provides location coordinates
-GSM Module-	Enables SMS and phone-call communication
-LED	-Indicates a pending emergency alert
-Push Button-	Allows cancellation of a false alert
-Breadboard and Jumper Wires	Circuit connections
-Helmet / Prototype Enclosure	Physical prototype structure
+*ESP32	-Main microcontroller
+*MPU-series motion sensor	Measures acceleration and angular velocity
+*GPS Module-	Provides location coordinates
+*GSM Module-	Enables SMS and phone-call communication
+*LED	-Indicates a pending emergency alert
+*Push Button-	Allows cancellation of a false alert
+*Breadboard and Jumper Wires	Circuit connections
+*Helmet / Prototype Enclosure	Physical prototype structure
 
 # Software and Technologies
 
