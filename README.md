@@ -90,4 +90,7 @@ The Smart Helmet project demonstrates the integration of embedded sensing, micro
 
 It provides a foundation for exploring connected safety systems and further development in IoT and embedded electronics.
 
+
+<img width="798" height="1201" alt="working prototype" src="https://github.com/user-attachments/assets/78553066-665c-4f11-b5a0-f16a6256f199" />
+
 ⸻
