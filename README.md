@@ -20,24 +20,24 @@ The Smart Helmet prototype explores an automated approach to detecting a possibl
 
 # Objectives
 
- Detect sudden motion changes using an inertial sensor.
- Identify possible accident-like events using programmed thresholds.
- Provide a confirmation period to reduce false alerts.
- Allow manual cancellation through a push button.
- Attempt emergency SMS and phone-call communication using GSM.
- Obtain location information through GPS when a valid fix is available.
+ * Detect sudden motion changes using an inertial sensor.
+ * Identify possible accident-like events using programmed thresholds.
+ * Provide a confirmation period to reduce false alerts.
+ * Allow manual cancellation through a push button.
+ * Attempt emergency SMS and phone-call communication using GSM.
+ * Obtain location information through GPS when a valid fix is available.
 
 # Hardware Components
 
 Component	Purpose
-*ESP32	-Main microcontroller
-*MPU-series motion sensor	Measures acceleration and angular velocity
-*GPS Module-	Provides location coordinates
-*GSM Module-	Enables SMS and phone-call communication
-*LED	-Indicates a pending emergency alert
-*Push Button-	Allows cancellation of a false alert
-*Breadboard and Jumper Wires	Circuit connections
-*Helmet / Prototype Enclosure	Physical prototype structure
+* ESP32	-Main microcontroller
+* MPU-series motion sensor	Measures acceleration and angular velocity
+* GPS Module-	Provides location coordinates
+* GSM Module-	Enables SMS and phone-call communication
+* LED	-Indicates a pending emergency alert
+* Push Button-	Allows cancellation of a false alert
+* Breadboard and Jumper Wires	Circuit connections
+* Helmet / Prototype Enclosure	Physical prototype structure
 
 # Software and Technologies
 
