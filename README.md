@@ -93,4 +93,7 @@ It provides a foundation for exploring connected safety systems and further deve
 
 <img width="798" height="1201" alt="working prototype" src="https://github.com/user-attachments/assets/78553066-665c-4f11-b5a0-f16a6256f199" />
 
+<img width="3120" height="4160" alt="final 2" src="https://github.com/user-attachments/assets/5f45ca62-e015-4574-bec1-75132cf25586" />
+
+
 ⸻
